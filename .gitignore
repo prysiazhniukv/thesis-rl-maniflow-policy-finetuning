@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+.venv-gpu/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.ckpt
+*.zarr
+wandb/
+outputs/
+thesis.tar.gz
+# Raw logs stay local; configs and result CSVs are versioned.
+experiments/logs/*
+!experiments/logs/.gitkeep

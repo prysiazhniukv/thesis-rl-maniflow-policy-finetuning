@@ -1,0 +1,35 @@
+# MetaWorld + ManiFlow on Linux with an RTX 5090. PyTorch itself is installed by
+# scripts/setup_work_machine.sh from the CUDA 12.8 index (upstream pins 2.4.1,
+# which has no RTX 50-series support). Adroit/RoboTwin/PyTorch3D are left out.
+numpy==1.23.5
+scipy==1.10.1
+Cython==0.29.35
+setuptools==78.1.1
+wheel
+patchelf==0.17.2.0
+cffi
+glfw
+fasteners~=0.15
+imageio
+zarr==2.12.0
+numcodecs==0.12.1
+numba==0.60.0
+dill==0.3.5.1
+hydra-core==1.2.0
+omegaconf==2.3.0
+einops==0.8.1
+timm==1.0.15
+termcolor
+natsort
+tqdm==4.66.5
+wandb
+open3d
+opencv-python==4.5.5.64
+matplotlib==3.7.5
+dm_env
+transformers==4.46.1
+diffusers==0.27.2
+huggingface_hub==0.25.0
+accelerate==0.34.2
+moviepy==1.0.3
+pytest

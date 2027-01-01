@@ -1,0 +1,17 @@
+# Light CPU environment for unit tests and plotting on the Mac (no simulators).
+torch==2.7.1
+torchvision==0.22.1
+numpy==1.23.5
+zarr==2.12.0
+numcodecs==0.12.1
+einops==0.8.1
+timm==1.0.15
+termcolor
+dill==0.3.5.1
+hydra-core==1.2.0
+omegaconf==2.3.0
+numba==0.60.0
+scipy==1.10.1
+matplotlib==3.7.5
+tqdm==4.66.5
+pytest

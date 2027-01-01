@@ -1,6 +1,6 @@
 import gym
 import numpy as np
-import pytorch3d.ops as torch3d_ops
+import maniflow.common.fps as torch3d_ops  # thesis: PyTorch3D is optional
 import torch
 import os
 
@@ -74,7 +74,6 @@ def point_cloud_sampling(point_cloud:np.ndarray, num_points:int, method:str='fps
     elif method == 'fps':
         # fast point cloud sampling using torch3d
         point_cloud = torch.from_numpy(point_cloud).unsqueeze(0).cuda()
-        num_points = torch.tensor([num_points]).cuda()
         # remember to only use coord to sample
         _, sampled_indices = torch3d_ops.sample_farthest_points(points=point_cloud[...,:3], K=num_points)
         point_cloud = point_cloud.squeeze(0).cpu().numpy()

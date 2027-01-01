@@ -3,7 +3,7 @@
 
 import torch
 import numpy as np
-import pytorch3d.ops as torch3d_ops
+import maniflow.common.fps as torch3d_ops  # thesis: PyTorch3D is optional
 import random
 
 
